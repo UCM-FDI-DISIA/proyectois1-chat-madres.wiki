@@ -40,17 +40,51 @@ Basado en la gestión de riesgos de Boehm.
 Escribir
 
 # Sprint
-Duración: 2 semanas
-Objetivo del Sprint: Implementar el juego Scrabble.
 
-## Sprint Planning
-Product Owner: Antonio Gao 
+## Duración
 
-Equipo de desarrollo: 
+* **Duración:** 2 semanas
+* **Objetivo:** Implementar el juego Scrabble.
+
+Este sprint marca el inicio del desarrollo del proyecto. Se centra en construir la estructura esencial para que una partida funcional pueda realizarse de principio a fin.
+
+---
+
+## Objetivos del Sprint
+
+* Definir y aplicar las reglas básicas del juego en su versión digital.
+* Desarrollar las funcionalidades principales descritas en las historias de usuario.
+* Establecer una estructura mínima de trabajo colaborativo.
+* Organizar y asignar tareas al equipo de desarrollo.
+* Utilizar GitHub (Issues y Project Board) como herramienta central de seguimiento.
+
+---
+
+
+## Roles
+
+* **Product Owner:** 
+Antonio Gao
+* **Scrum Master:** 
+
+Sara Alonso Bartolomé
+* **Equipo de desarrollo:** 
 Rocío Larrea Briceño
 Silvia García Torres
 Sara Marín Ochoa
 Daniel Doménech Herranz
 Ana Marcos Hernández
 
-Scrum Master: Sara Alonso Bartolomé
+> Estos roles se documentarán a medida que avance el trabajo colaborativo.
+
+---
+
+## Seguimiento
+
+El progreso de este sprint se gestionará mediante:
+* **Issues:** para registrar y asignar tareas.
+* **Project Backlog:** para organizar el flujo de trabajo.
+* **Revisiones periódicas:** para evaluar el avance y ajustar prioridades.
+* [[Ver Issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)
+* [[Ver Project Backlog](https://github.com/TU_USUARIO/TU_REPOSITORIO/projects)](https://github.com/TU_USUARIO/TU_REPOSITORIO/projects)
+
