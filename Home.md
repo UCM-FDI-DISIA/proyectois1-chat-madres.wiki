@@ -84,6 +84,6 @@ El progreso de este sprint se gestionará mediante:
 * **Issues:** para registrar y asignar tareas.
 * **Project Backlog:** para organizar el flujo de trabajo.
 * **Revisiones periódicas:** para evaluar el avance y ajustar prioridades.
-* [[Ver Issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)
-* [[Ver Project Backlog](https://github.com/orgs/UCM-FDI-DISIA/projects/157/views/1)
+* [Ver Issues](https://github.com/UCM-FDI-DISIA/proyectois1-chat-madres/issues)
+* [Ver Project Backlog](https://github.com/orgs/UCM-FDI-DISIA/projects/157/views/1)
 
