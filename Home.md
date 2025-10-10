@@ -12,7 +12,8 @@ Este proyecto tiene como objetivo programar e implementar una versión digital d
 
 Este proyecto no solo busca recrear una versión funcional del juego, sino también aplicar buenas prácticas de programación y colaboración en equipo.
 
-
+# Objetivos
+//hay que escribirlo
 
 # Gestión de riesgos
 
