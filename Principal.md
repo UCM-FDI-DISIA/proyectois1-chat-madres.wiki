@@ -1,3 +1,5 @@
+# Scrabble
+
 Scrabble es un juego de mesa clásico de palabras que combina estrategia, vocabulario y pensamiento crítico. Fue creado en 1938 por Alfred Butts, un arquitecto estadounidense, y desde entonces se ha convertido en uno de los juegos de palabras más populares del mundo.
 
 En Scrabble, los jugadores utilizan fichas con letras para formar palabras sobre un tablero cuadriculado. Cada letra tiene un valor en puntos, y el objetivo del juego es obtener la mayor puntuación posible construyendo palabras en el tablero, aprovechando casillas especiales que duplican o triplican el valor de letras o palabras completas.
