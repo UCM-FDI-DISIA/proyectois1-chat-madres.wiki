@@ -39,5 +39,18 @@ Basado en la gestión de riesgos de Boehm.
 # Estructura
 Escribir
 
-# Equipo
-Nuestros nombres
+# Sprint
+Duración: 2 semanas
+Objetivo del Sprint: Implementar el juego Scrabble.
+
+## Sprint Planning
+Product Owner: Antonio Gao 
+
+Equipo de desarrollo: 
+Rocío Larrea Briceño
+Silvia García Torres
+Sara Marín Ochoa
+Daniel Doménech Herranz
+Ana Marcos Hernández
+
+Scrum Master: Sara Alonso Bartolomé
