@@ -66,13 +66,12 @@ Este sprint marca el inicio del desarrollo del proyecto. Se centra en construir 
 * **Product Owner:** 
 Antonio Gao
 * **Scrum Master:** 
-
 Sara Alonso Bartolomé
 * **Equipo de desarrollo:** 
-Rocío Larrea Briceño
-Silvia García Torres
-Sara Marín Ochoa
-Daniel Doménech Herranz
+Rocío Larrea Briceño,
+Silvia García Torres,
+Sara Marín Ochoa,
+Daniel Doménech Herranz y
 Ana Marcos Hernández
 
 > Estos roles se documentarán a medida que avance el trabajo colaborativo.
