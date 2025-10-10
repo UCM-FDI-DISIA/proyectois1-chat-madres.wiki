@@ -1,5 +1,5 @@
 # Gestión de Riesgos  
-Basado en la matriz de priorización de riesgos de Boehm.
+Basado en la gestión de riesgos de Boehm.
 
 | Categoría       | Riesgo                                                                                         | Probabilidad | Severidad     | Nivel           | Mitigación                                                                                       |
 |------------------|------------------------------------------------------------------------------------------------|-------------:|--------------:|---------------:|----------------------------------------------------------------------------------------------------|
