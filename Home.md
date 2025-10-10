@@ -36,5 +36,8 @@ Basado en la gestión de riesgos de Boehm.
 | Global           | Cambios de requisitos no controlados que alteran la arquitectura.                              | Remoto       | Crítico       | Medio          | Acordar bien lo que se va a hacer antes de cambiar cosas.                                          |
 | Global           | No realizar suficientes pruebas antes de la entrega, resultando en errores graves.             | Frecuente    | Crítico       | Intolerable    | Probar todo bien antes de entregar para evitar fallos grandes.                                     |
 
+# Estructura
+Escribir
+
 # Equipo
 Nuestros nombres
