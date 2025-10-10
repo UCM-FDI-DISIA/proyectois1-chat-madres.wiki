@@ -12,6 +12,8 @@ Este proyecto tiene como objetivo programar e implementar una versión digital d
 
 Este proyecto no solo busca recrear una versión funcional del juego, sino también aplicar buenas prácticas de programación y colaboración en equipo.
 
+
+
 # Gestión de riesgos
 
 Basado en la gestión de riesgos de Boehm.
