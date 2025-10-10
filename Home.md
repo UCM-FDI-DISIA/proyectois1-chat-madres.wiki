@@ -85,5 +85,5 @@ El progreso de este sprint se gestionará mediante:
 * **Project Backlog:** para organizar el flujo de trabajo.
 * **Revisiones periódicas:** para evaluar el avance y ajustar prioridades.
 * [[Ver Issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)
-* [[Ver Project Backlog](https://github.com/TU_USUARIO/TU_REPOSITORIO/projects)](https://github.com/TU_USUARIO/TU_REPOSITORIO/projects)
+* [[Ver Project Backlog](https://github.com/orgs/UCM-FDI-DISIA/projects/157/views/1)
 
