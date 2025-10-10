@@ -1,5 +1,5 @@
-# 🧩 Gestión de Riesgos – Proyecto Scrabble Digital  
-Basado en la matriz de priorización de riesgos de Boehm (1991).
+# Gestión de Riesgos  
+Basado en la matriz de priorización de riesgos de Boehm.
 
 | Categoría       | Riesgo                                                                                         | Probabilidad | Severidad     | Nivel           | Mitigación                                                                                       |
 |------------------|------------------------------------------------------------------------------------------------|-------------:|--------------:|---------------:|----------------------------------------------------------------------------------------------------|
