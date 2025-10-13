@@ -13,18 +13,14 @@ Este proyecto tiene como objetivo programar e implementar una versión digital d
 Este proyecto no solo busca recrear una versión funcional del juego, sino también aplicar buenas prácticas de programación y colaboración en equipo.
 
 # Objetivos
+
 Scrubble es un juego que invita a jugar con el lenguaje desde la creatividad y la ocurrencia. Sus objetivos principales son:
-* Estimular la creatividad lingüística
-* Invitar a las personas jugadoras a formar palabras usando letras al azar.
-* Fomentar la improvisación y la agilidad mental
-* Promover respuestas rápidas, inesperadas y justificadas en el momento
-* Explorar los límites del lenguaje
-* Ejercitar la argumentación
-* No basta con formar una palabra: hay que defender su existencia, uso o significado ante el resto de las personas
-* Celebrar el error 
-* Convertir el balbuceo, la duda o el fallo en una oportunidad para el juego y su dinámica
-* Promover la risa, la complicidad y el juego colectivo
-* Generar momentos de humor, conexión y creatividad compartida
+* **Estimular la creatividad lingüística:** invitar a las personas jugadoras a formar palabras reales, a partir de combinaciones aleatorias de letras.
+* **Fomentar la improvisación y la agilidad mental:** promover respuestas rápidas, ingeniosas y justificadas en el momento.
+* **Explorar los límites del conocimiento y uso del idioma:** valorar palabras poco comunes, olvidadas o inesperadas, siempre dentro del idioma compartido.
+* **Ejercitar la argumentación:** no basta con proponer una palabra, hay que defender su existencia, uso o significado ante el resto de las personas.
+* **Celebrar el error:** convertir la duda o el fallo en una oportunidad para el juego, la reflexión y la risa.
+* **Promover la complicidad y el juego colectivo:** generar momentos de humor, conexión y creatividad compartida.
 
 # Gestión de riesgos
 
