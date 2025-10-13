@@ -14,6 +14,21 @@ Este proyecto no solo busca recrear una versión funcional del juego, sino tambi
 
 # Objetivos
 
+El objetivo general de este proyecto es desarrollar una versión digital del clásico juego de mesa Scrabble, adaptada al entorno digital bajo el nombre Scrubble, que ofrezca una experiencia de juego fluida, intuitiva y fiel a las reglas originales.
+
+**Objetivos específicos**
+* Desarrollar una versión digital y completamente funcional del juego Scrabble.
+* Permitir partidas entre 2 y 4 jugadores, gestionando los turnos de forma automática y manteniendo la coherencia de las reglas.
+* Diseñar una interfaz gráfica clara y atractiva, que muestre de manera visual el tablero, las fichas disponibles y la puntuación de cada jugador.
+* Implementar un sistema de validación automática de palabras, que utilice un diccionario interno para comprobar la validez de las jugadas en tiempo real.
+* Gestionar el reparto, colocación y reposición de fichas, respetando las cantidades y valores originales del juego.
+* Calcular la puntuación de cada jugada de forma automática, teniendo en cuenta las casillas especiales del tablero (doble/triple letra o palabra).
+* Registrar el historial de jugadas y puntuaciones para permitir la revisión de la partida en cualquier momento.
+* Ofrecer un sistema de ayuda o guía que facilite la comprensión de las reglas a los nuevos jugadores.
+* Mantener un registro de riesgos, tareas y avances, fomentando la colaboración y el seguimiento del progreso del desarrollo.
+* Garantizar un rendimiento fluido y una experiencia de usuario estable, minimizando errores y optimizando tiempos de respuesta.
+* Asegurar la calidad del código, mediante buenas prácticas de programación, control de versiones y pruebas continuas.
+
 
 # Gestión de riesgos
 
