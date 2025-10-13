@@ -53,6 +53,13 @@ Basado en la gestión de riesgos de Boehm.
 
 # Estructura 
 
+El repositorio de Scrubble está organizado para facilitar el desarrollo colaborativo, la documentación clara y el seguimiento ágil del progreso del proyecto. A continuación, se detallan los principales componentes que lo conforman:
+README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
+Wiki: espacio dedicado a la documentación funcional y técnica del proyecto. Contiene los objetivos, la descripción del sistema, las historias de usuario, la gestión de riesgos, la arquitectura prevista y las guías de instalación y contribución. Se actualiza conforme avanza el desarrollo.
+Project Backlog: repositorio de todas las funcionalidades planificadas, mejoras y requisitos pendientes de implementar. 
+Sprint Backlog: conjunto de tareas seleccionadas del Project Backlog para desarrollarse durante un sprint determinado. Permite al equipo centrarse en objetivos concretos y medibles a corto plazo, facilitando la planificación y el seguimiento del progreso.
+Issues: sección utilizada para registrar incidencias, nuevas funcionalidades o mejoras propuestas.
+Project Board: tablero visual que refleja el estado actual de las tareas (To Do, In Progress, Done). Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo.
 
 # Sprint
 
