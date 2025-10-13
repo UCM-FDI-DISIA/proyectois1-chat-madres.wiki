@@ -44,7 +44,16 @@ Basado en la gestión de riesgos de Boehm.
 | Global           | No realizar suficientes pruebas antes de la entrega, resultando en errores graves.             | Frecuente    | Crítico       | Intolerable    | Probar todo bien antes de entregar para evitar fallos grandes.                                     |
 
 # Estructura
-Escribir
+
+Scrubble se desarrolla en rondas donde cada jugador, por turno, debe formar una palabra real utilizando un conjunto limitado de letras obtenidas al azar. La mecánica principal se basa en el cruce entre azar, lenguaje y justificación verbal.
+La estructura básica del juego es la siguiente:
+1. **Elección del primer jugador:** se colocan todas las fichas dentro de su bolsa y cada jugador coge una ficha, aquel jugador que tenga la letra más próxima al principio del alfabeto será el que comience la partida (el comodín se considera anterior a la letra "A"). Se vuelven a dejar todas estas fichas dentro de la bolsa.
+2. **Reparto de letras:** al inicio de cada ronda, cada jugador coge 7 fichas y las coloca en su atril.
+3. **Turno del primer jugador:** combina dos o más letras para formar una palabra en vertical u horizontal, la cual debe tener una de sus letras en la casilla central. 
+4. **Turno del resto de jugadores:** cada persona, en su turno, debe hacer uno de los siguientes movimientos: proponer una palabra real que pueda formarse únicamente con las letras disponibles, pasar (es decir, perder el turno) o cambiar una o todas las fichas de su atril por unas fichas nuevas de la bolsa (en este caso, ese jugador no podrá formar palabra hasta el siguiente turno). 
+5. **Comprobación de palabras:** tras proponer su palabra, el sistema verificará automáticamente su validez utilizando su propio diccionario interno. De este modo, no será necesario que el grupo compruebe manualmente la palabra ni que recurra a fuentes externas.
+6. **Puntuación:** la puntuación de una palabra se obtiene sumando el valor de cada letra y aplicando los premios del tablero (doble o triple letra/palabra). Cuando un jugador utiliza las 7 fichas de su atril en un solo turno, realiza un SCRABBLE y obtiene 50 puntos adicionales, que se suman al resultado de la palabra (tras aplicar los multiplicadores). Al finalizar su turno, el jugador repone sus fichas hasta tener nuevamente 7 en el atril.
+7. **Final de la partida:** la partida termina cuando un jugador usa todas sus fichas y no quedan más en la bolsa o todos los jugadores pasan dos turnos consecutivos. Al final, el sistema resta de la puntuación de cada jugador el valor de las letras que le queden en el atril. Se suman esos puntos al total del jugador que se quedó sin fichas.
 
 # Sprint
 
