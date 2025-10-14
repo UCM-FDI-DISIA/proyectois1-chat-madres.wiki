@@ -156,37 +156,24 @@ Triple palabra (TP) | Rojo | Triplica el valor total de la palabra
 
 * Modificar el tablero, fichas y efectos.
 * Seleccionar el idioma: por ahora solo usaremos el español de la RAE.
-* Modo party: poder jugar más de 4 jugadores.
-* Límite de tiempo por jugada.
-* Scrabble temático.
-* Jugadores automáticos (con selección de dificultad).
+* Tener un modo party: poder jugar más de 4 jugadores.
+* Tener límite de tiempo por jugada.
+* Tener un Scrabble temático.
+* Tener jugadores automáticos (con selección de dificultad).
 * Crear una cuenta y poder iniciar sesión automáticamente guardando así mi progreso.
 para guardar mi progreso y evitar introducir mis credenciales cada vez que juego.
 * Completar misiones secundarias pudiendo obtener distintos aspectos visuales como tableros y fichas personalizadas.
 * Poder realizar microtransacciones pudiendo así acelerar el proceso de obtención de aspectos sin necesidad de completar todas las misiones secundarias.
 * Tener un botón de agradecimiento o donación.
-
-
-poder jugar partidas online con otros usuarios
-para disfrutar Scrabble en modo multijugador en tiempo real
-añadir amigos a una lista
-para poder invitarlos fácilmente y ver cuando están conectados
-quiero seleccionar la música de fondo durante el juego
-para personalizar mi experiencia al máximo nivel
-poder seleccionar el tamaño de tablero
-para adaptar el tablero a mi nivel de dificultad o tiempo disponible
-personalizar los métodos de obtención de puntos (multiplicadores)
-para adaptar las reglas del juego a mis preferencias o jugar de manera más estratégica
-poder consultar un registro de estadísticas de las partidas anteriores
-para evaluar mi rendimiento y progreso a lo largo del tiempo
-poder realizar apuestas simbólicas entre amigos (educativo) 
-para añadir emoción al juego y contribuir con una pequeña comisión a los desarrolladores
-consultar un leaderboard global
-para comparar mis resultados con otros usuarios y subir en el ranking
-tener acceso a un botón de créditos
-para conocer al equipo de desarrollo y leer llos agradecimientos correspondientes
-
-* 
+* Poder jugar partidas online con otros usuarios.
+* Añadir amigos a una lista.
+* Seleccionar la música de fondo durante el juego.
+* Seleccionar el tamaño de tablero y su dificultad.
+* Personalizar los métodos de obtención de puntos (multiplicadores).
+* Consultar un registro de estadísticas de las partidas anteriores.
+* Poder realizar apuestas simbólicas entre amigos (educativo).
+* Consultar un leaderboard global.
+* Tener acceso a un botón de créditos donde conocer al equipo de desarrollo y leer los agradecimientos correspondientes.
 
 
 # Objetivos del proyecto
