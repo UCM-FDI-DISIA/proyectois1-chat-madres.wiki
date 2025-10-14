@@ -195,7 +195,7 @@ Basado en la gestión de riesgos de Boehm.
 
 # Estructura 
 
-El repositorio de Scrubble está organizado para facilitar el desarrollo colaborativo, la documentación clara y el seguimiento ágil del progreso del proyecto. A continuación, se detallan los principales componentes que lo conforman:
+El repositorio de Scrabble está organizado para facilitar el desarrollo colaborativo, la documentación clara y el seguimiento ágil del progreso del proyecto. A continuación, se detallan los principales componentes que lo conforman:
 
 * README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
 
