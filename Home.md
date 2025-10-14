@@ -21,10 +21,10 @@ El objetivo del Scrabble es formar palabras sobre un tablero y sumar la mayor ca
 
 **Materiales del juego:**
 
-> 1 tablero con 225 casillas (15x15).
-> 100 fichas de letras, cada una con un valor en puntos.
-> 4 atriles (uno por jugador).
-> 1 bolsa para guardar las fichas.
+* 1 tablero con 225 casillas (15x15).
+* 100 fichas de letras, cada una con un valor en puntos.
+* 4 atriles (uno por jugador).
+* 1 bolsa para guardar las fichas.
 
 
 **Distribución y valor de las letras (versión española):**
