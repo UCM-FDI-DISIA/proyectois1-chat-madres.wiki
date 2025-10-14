@@ -14,12 +14,15 @@ Este proyecto no solo busca recrear una versión funcional del juego, sino tambi
 
 # Como jugar a nuestro Scrabble (reglas)
 
+
 **Objetivo del juego:**
 
 El objetivo del Scrabble es formar palabras sobre un tablero y sumar la mayor cantidad de puntos posibles usando las letras disponibles.
 
 
+
 **Materiales del juego:**
+
 
 * 1 tablero con 225 casillas (15x15).
 * 100 fichas de letras, cada una con un valor en puntos.
@@ -27,7 +30,9 @@ El objetivo del Scrabble es formar palabras sobre un tablero y sumar la mayor ca
 * 1 bolsa para guardar las fichas.
 
 
+
 **Distribución y valor de las letras (versión española):**
+
 
 Letra | Cantidad | Puntos | Letra | Cantidad | Puntos
 -- | -- | -- | -- | -- | --
@@ -48,43 +53,56 @@ M | 2 | 3 | Z | 1 | 10
 Comodines (blancos) | 2 | 0 |   |   |  
 
 
+
 **Jugadores:**
+
 
 De 2 a 4 jugadores.
 
 
+
 **Preparación:**
 
-> Todas las fichas van en la bolsa.
-> Cada jugador toma 7 fichas al azar de la bolsa y las coloca en su atril.
-> Se elige quién comienza (por sorteo).
-> El turno de juego sigue en sentido horario.
+
+* Todas las fichas van en la bolsa.
+* Cada jugador toma 7 fichas al azar de la bolsa y las coloca en su atril.
+* Se elige quién comienza (por sorteo).
+* El turno de juego sigue en sentido horario.
+
 
 
 **Desarrollo del juego:**
 
+
 Cada turno, un jugador puede:
-> Formar una palabra válida en el tablero.
-> Intercambiar fichas (si quedan en la bolsa).
-> Pasar el turno (si no puede o no quiere jugar).
+*  Formar una palabra válida en el tablero.
+*  Intercambiar fichas (si quedan en la bolsa).
+*  Pasar el turno (si no puede o no quiere jugar).
+
 
 1. Colocación de palabras:
 
-> Las palabras pueden colocarse horizontal o verticalmente.
-> El primer jugador debe colocar una palabra horizontal o verticalmente de forma que una de las letras pase por el centro del tablero (casilla estrella ⭐).
-> En turnos siguientes, las palabras nuevas deben conectarse con alguna ya existente (como en un crucigrama).
-> Se pueden formar varias palabras nuevas en un mismo turno, si al colocar una palabra se crean otras cruzadas.
+
+*  Las palabras pueden colocarse horizontal o verticalmente.
+*  El primer jugador debe colocar una palabra horizontal o verticalmente de forma que una de las letras pase por el centro del tablero (casilla estrella ⭐).
+*  En turnos siguientes, las palabras nuevas deben conectarse con alguna ya existente (como en un crucigrama).
+*  Se pueden formar varias palabras nuevas en un mismo turno, si al colocar una palabra se crean otras cruzadas.
+
 
 2. Validez de las palabras:
 
-> Solo se aceptan palabras del diccionario oficial del idioma en que se juegue (por ahora, el español).
-> No se permiten: nombres propios, abreviaturas, siglas, prefijos o sufijos aislados, palabras con guiones o apóstrofes.
+
+*  Solo se aceptan palabras del diccionario oficial del idioma en que se juegue (por ahora, el español).
+*  No se permiten: nombres propios, abreviaturas, siglas, prefijos o sufijos aislados, palabras con guiones o apóstrofes.
+
 
 3. Puntuación:
 
-> Cada letra tiene un valor.
-> Se suman los puntos de todas las letras que componen la palabra.
-> Si una letra o palabra se coloca sobre una casilla especial, se aplica el bono correspondiente:
+
+*  Cada letra tiene un valor.
+*  Se suman los puntos de todas las letras que componen la palabra.
+*  Si una letra o palabra se coloca sobre una casilla especial, se aplica el bono correspondiente:
+
 
 Tipo de casilla | Color | Efecto
 -- | -- | --
@@ -93,34 +111,46 @@ Triple letra (TL) | Azul oscuro | Triplica el valor de la letra colocada
 Doble palabra (DP) | Rosa | Duplica el valor total de la palabra
 Triple palabra (TP) | Rojo | Triplica el valor total de la palabra
 
-> Si un jugador usa sus 7 fichas en un turno, obtiene un premio de +50 puntos.
+
+*  Si un jugador usa sus 7 fichas en un turno, obtiene un premio de +50 puntos.
+
 
 4. Reposición de fichas:
 
-> Después de colocar una palabra, el jugador toma nuevas fichas de la bolsa hasta volver a tener 7.
+
+* Después de colocar una palabra, el jugador toma nuevas fichas de la bolsa hasta volver a tener 7.
+
 
 5. Intercambio de fichas
 
-> Solo se puede hacer si quedan al menos el mismo número de fichas a querer cambiar en la bolsa.
-> El jugador descarta las que quiera y toma el mismo número de fichas de la bolsa al azar.
-> Pierde su turno al hacerlo.
+
+*  Solo se puede hacer si quedan al menos el mismo número de fichas a querer cambiar en la bolsa.
+*  El jugador descarta las que quiera y toma el mismo número de fichas de la bolsa al azar.
+*  Pierde su turno al hacerlo.
+
 
 6. Paso de turno
 
-> El jugador puede pasar si no desea jugar.
+
+* El jugador puede pasar si no desea jugar.
+
 
 
 **Fin del juego:**
 
+
 1. El juego termina cuando:
 
-> No quedan fichas en la bolsa y un jugador usa todas sus letras
-> Todos los jugadores pasan dos turnos seguidos.
+
+*  No quedan fichas en la bolsa y un jugador usa todas sus letras
+* Todos los jugadores pasan dos turnos seguidos.
+
 
 2. Puntuación final:
 
-> Se restan los puntos de las fichas no usadas.
-> Gana quien tenga más puntos totales.
+
+*  Se restan los puntos de las fichas no usadas.
+*  Gana quien tenga más puntos totales.
 
 
 
@@ -167,17 +197,17 @@ Basado en la gestión de riesgos de Boehm.
 
 El repositorio de Scrubble está organizado para facilitar el desarrollo colaborativo, la documentación clara y el seguimiento ágil del progreso del proyecto. A continuación, se detallan los principales componentes que lo conforman:
 
-README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
+* README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
 
-Wiki: espacio dedicado a la documentación funcional y técnica del proyecto. Contiene los objetivos, la descripción del sistema, las historias de usuario, la gestión de riesgos, la arquitectura prevista y las guías de instalación y contribución. Se actualiza conforme avanza el desarrollo.
+* Wiki: espacio dedicado a la documentación funcional y técnica del proyecto. Contiene los objetivos, la descripción del sistema, las historias de usuario, la gestión de riesgos, la arquitectura prevista y las guías de instalación y contribución. Se actualiza conforme avanza el desarrollo.
 
-Project Backlog: repositorio de todas las funcionalidades planificadas, mejoras y requisitos pendientes de implementar. 
+* Project Backlog: repositorio de todas las funcionalidades planificadas, mejoras y requisitos pendientes de implementar. 
 
-Sprint Backlog: conjunto de tareas seleccionadas del Project Backlog para desarrollarse durante un sprint determinado. Permite al equipo centrarse en objetivos concretos y medibles a corto plazo, facilitando la planificación y el seguimiento del progreso.
+* Sprint Backlog: conjunto de tareas seleccionadas del Project Backlog para desarrollarse durante un sprint determinado. Permite al equipo centrarse en objetivos concretos y medibles a corto plazo, facilitando la planificación y el seguimiento del progreso.
 
-Issues: sección utilizada para registrar incidencias, nuevas funcionalidades o mejoras propuestas.
+* Issues: sección utilizada para registrar incidencias, nuevas funcionalidades o mejoras propuestas.
 
-Project Board: tablero visual que refleja el estado actual de las tareas (To Do, In Progress, Done). Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo.
+* Project Board: tablero visual que refleja el estado actual de las tareas (To Do, In Progress, Done). Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo.
 
 
 # Sprint
