@@ -12,7 +12,119 @@ Este proyecto tiene como objetivo programar e implementar una versión digital d
 
 Este proyecto no solo busca recrear una versión funcional del juego, sino también aplicar buenas prácticas de programación y colaboración en equipo.
 
-# Objetivos
+# Como jugar a nuestro Scrabble (reglas)
+
+**Objetivo del juego:**
+
+El objetivo del Scrabble es formar palabras sobre un tablero y sumar la mayor cantidad de puntos posibles usando las letras disponibles.
+
+
+**Materiales del juego:**
+
+> 1 tablero con 225 casillas (15x15).
+> 100 fichas de letras, cada una con un valor en puntos.
+> 4 atriles (uno por jugador).
+> 1 bolsa para guardar las fichas.
+
+
+**Distribución y valor de las letras (versión española):**
+
+Letra | Cantidad | Puntos | Letra | Cantidad | Puntos
+-- | -- | -- | -- | -- | --
+A | 12 | 1 | N | 5 | 1
+B | 2 | 3 | Ñ | 1 | 8
+C | 4 | 3 | O | 9 | 1
+CH | 1 | 5 | P | 2 | 3
+D | 5 | 2 | Q | 1 | 5
+E | 12 | 1 | R | 5 | 1
+F | 1 | 4 | RR | 1 | 8
+G | 2 | 2 | S | 6 | 1
+H | 2 | 4 | T | 4 | 1
+I | 6 | 1 | U | 5 | 1
+J | 1 | 8 | V | 1 | 4
+L | 4 | 1 | X | 1 | 8
+LL | 1 | 8 | Y | 1 | 4
+M | 2 | 3 | Z | 1 | 10
+Comodines (blancos) | 2 | 0 |   |   |  
+
+
+**Jugadores:**
+
+De 2 a 4 jugadores.
+
+
+**Preparación:**
+
+> Todas las fichas van en la bolsa.
+> Cada jugador toma 7 fichas al azar de la bolsa y las coloca en su atril.
+> Se elige quién comienza (por sorteo).
+> El turno de juego sigue en sentido horario.
+
+
+**Desarrollo del juego:**
+
+Cada turno, un jugador puede:
+> Formar una palabra válida en el tablero.
+> Intercambiar fichas (si quedan en la bolsa).
+> Pasar el turno (si no puede o no quiere jugar).
+
+1. Colocación de palabras:
+
+> Las palabras pueden colocarse horizontal o verticalmente.
+> El primer jugador debe colocar una palabra horizontal o verticalmente de forma que una de las letras pase por el centro del tablero (casilla estrella ⭐).
+> En turnos siguientes, las palabras nuevas deben conectarse con alguna ya existente (como en un crucigrama).
+> Se pueden formar varias palabras nuevas en un mismo turno, si al colocar una palabra se crean otras cruzadas.
+
+2. Validez de las palabras:
+
+> Solo se aceptan palabras del diccionario oficial del idioma en que se juegue (por ahora, el español).
+> No se permiten: nombres propios, abreviaturas, siglas, prefijos o sufijos aislados, palabras con guiones o apóstrofes.
+
+3. Puntuación:
+
+> Cada letra tiene un valor.
+> Se suman los puntos de todas las letras que componen la palabra.
+> Si una letra o palabra se coloca sobre una casilla especial, se aplica el bono correspondiente:
+
+Tipo de casilla | Color | Efecto
+-- | -- | --
+Doble letra (DL) | Azul claro | Duplica el valor de la letra colocada
+Triple letra (TL) | Azul oscuro | Triplica el valor de la letra colocada
+Doble palabra (DP) | Rosa | Duplica el valor total de la palabra
+Triple palabra (TP) | Rojo | Triplica el valor total de la palabra
+
+> Si un jugador usa sus 7 fichas en un turno, obtiene un premio de +50 puntos.
+
+4. Reposición de fichas:
+
+> Después de colocar una palabra, el jugador toma nuevas fichas de la bolsa hasta volver a tener 7.
+
+5. Intercambio de fichas
+
+> Solo se puede hacer si quedan al menos el mismo número de fichas a querer cambiar en la bolsa.
+> El jugador descarta las que quiera y toma el mismo número de fichas de la bolsa al azar.
+> Pierde su turno al hacerlo.
+
+6. Paso de turno
+
+> El jugador puede pasar si no desea jugar.
+
+
+**Fin del juego:**
+
+1. El juego termina cuando:
+
+> No quedan fichas en la bolsa y un jugador usa todas sus letras
+> Todos los jugadores pasan dos turnos seguidos.
+
+2. Puntuación final:
+
+> Se restan los puntos de las fichas no usadas.
+> Gana quien tenga más puntos totales.
+
+
+
+# Objetivos del proyecto
 
 El objetivo general de este proyecto es desarrollar una versión digital del clásico juego de mesa Scrabble, adaptada al entorno digital bajo el nombre Scrubble, que ofrezca una experiencia de juego fluida, intuitiva y fiel a las reglas originales.
 
