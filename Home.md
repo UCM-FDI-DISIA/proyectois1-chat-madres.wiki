@@ -249,7 +249,7 @@ Este sprint marca el inicio del desarrollo del proyecto. Se centra en construir 
 * Desarrollar las funcionalidades principales descritas en las historias de usuario.
 * Establecer una estructura mínima de trabajo colaborativo.
 * Organizar y asignar tareas al equipo de desarrollo.
-* Utilizar GitHub (Issues y Project Board) como herramienta central de seguimiento.
+* Utilizar GitHub (Issues y Project Backlog) como herramienta central de seguimiento.
 
 ---
 
