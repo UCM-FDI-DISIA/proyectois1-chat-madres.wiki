@@ -245,8 +245,8 @@ Este sprint marca el inicio del desarrollo del proyecto. Se centra en construir 
 
 ## Objetivos del Sprint
 
+* Revisar las historias de usuario incorrectas.
 * Definir y aplicar las reglas básicas del juego en su versión digital.
-* Desarrollar las funcionalidades principales descritas en las historias de usuario.
 * Establecer una estructura mínima de trabajo colaborativo.
 * Organizar y asignar tareas al equipo de desarrollo.
 * Utilizar GitHub (Issues y Project Backlog) como herramienta central de seguimiento.
