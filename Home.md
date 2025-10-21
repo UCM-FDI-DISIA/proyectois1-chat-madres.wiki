@@ -280,3 +280,53 @@ El progreso de este sprint se gestionará mediante:
 * [Ver Issues](https://github.com/UCM-FDI-DISIA/proyectois1-chat-madres/issues)
 * [Ver Project Backlog](https://github.com/orgs/UCM-FDI-DISIA/projects/157/views/1)
 
+## Sprint - Viernes 17/10
+# Revisión del Sprint – Proyecto Scrabble
+
+1. Objetivos del Sprint
+* Empezar a armar la base del juego de Scrabble.
+* Organizarnos como equipo.
+* Crear los primeros elementos visuales (tablero y menú de ayuda).
+* Pensar en posibles riesgos y en historias de usuario opcionales.
+
+2. Logros del Sprint
+
+* Tablero visual:
+ - Se diseñó y mostró la cuadrícula principal del juego.
+ - No tiene funcionalidad todavía, pero servirá como base para seguir construyendo.
+
+* Menú de ayuda y navegación inicial:
+ - Se creó una interfaz sencilla para mostrar información y opciones.
+
+* Organización del equipo:
+ - Se repartieron tareas y roles.
+ - Se anotaron riesgos y posibles historias de usuario futuras.
+ - Se dejó claro qué hacer en las próximas etapas.
+
+3. Conclusiones de la Revisión
+* El tablero ya es visible, aunque aún no funcional.
+* Se cumplieron las tareas planeadas para este sprint inicial.
+* La estructura general del proyecto está encaminada para empezar con la lógica principal del juego en el siguiente sprint.
+
+# Retrospectiva del Sprint – Proyecto Scrabble
+1. Qué salió bien
+* Buena organización desde el principio.
+* Comunicación fluida entre los compañeros.
+* Se consiguió mostrar una primera versión visual del tablero.
+* Se documentaron ideas y posibles mejoras para adelante.
+
+2. Qué se puede mejorar
+* Empezar antes con la parte funcional y no quedarnos tanto en lo visual.
+* Coordinar mejor entre todos para que las piezas encajen más rápido.
+* Definir mejor qué tareas son realmente prioritarias.
+
+3. Acciones para el próximo Sprint
+* Empezar con la lógica básica del juego (turnos, colocación de fichas, validación de palabras, cálculo de puntos).
+* Conectar el tablero visual con la lógica real.
+* Trabajar en historias de usuario que tengan que ver directamente con jugar.
+* Mantener la buena organización y comunicación que ya tenemos.
+
+4. Conclusiones de la Retrospectiva
+* Es más eficiente empezar por la funcionalidad principal y dejar lo visual para después.
+* Tener una base clara facilita todo lo que se haga más adelante.
+* La buena organización y comunicación son un punto fuerte que conviene mantener.
