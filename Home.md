@@ -281,7 +281,7 @@ El progreso de este sprint se gestionará mediante:
 * [Ver Project Backlog](https://github.com/orgs/UCM-FDI-DISIA/projects/157/views/1)
 
 ## Sprint - Viernes 17/10
-### Revisión del Sprint – Proyecto Scrabble
+### Revisión del Sprint
 
 1. Objetivos del Sprint
 * Empezar a armar la base del juego de Scrabble.
@@ -308,7 +308,7 @@ El progreso de este sprint se gestionará mediante:
 * Se cumplieron las tareas planeadas para este sprint inicial.
 * La estructura general del proyecto está encaminada para empezar con la lógica principal del juego en el siguiente sprint.
 
-### Retrospectiva del Sprint – Proyecto Scrabble
+### Retrospectiva del Sprint
 1. Qué salió bien
 * Buena organización desde el principio.
 * Comunicación fluida entre los compañeros.
