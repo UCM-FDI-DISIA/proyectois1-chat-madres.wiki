@@ -292,16 +292,16 @@ El progreso de este sprint se gestionará mediante:
 2. Logros del Sprint
 
 * Tablero visual:
- -- Se diseñó y mostró la cuadrícula principal del juego.
- -- No tiene funcionalidad todavía, pero servirá como base para seguir construyendo.
+ ** Se diseñó y mostró la cuadrícula principal del juego.
+ ** No tiene funcionalidad todavía, pero servirá como base para seguir construyendo.
 
 * Menú de ayuda y navegación inicial:
- -- Se creó una interfaz sencilla para mostrar información y opciones.
+ ** Se creó una interfaz sencilla para mostrar información y opciones.
 
 * Organización del equipo:
- -- Se repartieron tareas y roles.
- -- Se anotaron riesgos y posibles historias de usuario futuras.
- -- Se dejó claro qué hacer en las próximas etapas.
+ ** Se repartieron tareas y roles.
+ ** Se anotaron riesgos y posibles historias de usuario futuras.
+ ** Se dejó claro qué hacer en las próximas etapas.
 
 3. Conclusiones de la Revisión
 * El tablero ya es visible, aunque aún no funcional.
