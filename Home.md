@@ -330,3 +330,69 @@ El progreso de este sprint se gestionará mediante:
 * Es más eficiente empezar por la funcionalidad principal y dejar lo visual para después.
 * Tener una base clara facilita todo lo que se haga más adelante.
 * La buena organización y comunicación son un punto fuerte que conviene mantener.
+
+## Sprint - Viernes 31/10
+### Revisión del Sprint
+
+1. Objetivos del Sprint
+* Crear las fichas y su repartición aleatoria
+* Desarrollar la colocación de palabras en el tablero.
+* Implementar la validación de palabras, de modo que si son válidas se fijen en el tablero, y si no, se devuelvan las fichas al atril.
+
+2. Logros del Sprint
+* Fichas
+  * Creación de las fichas y de la bolsa que las gestiona.
+  * Asignación aleatoria en función de la cantidad de cada letra disponible en la bolsa.
+
+* Interfaz de turno
+  * Mensaje informativo de inicio de turno.
+  * Pantalla de turno mostrando tablero actualizado y fichas de jugador.
+
+* Colocación de fichas en el tablero
+  * Desplazamiento correcto de las fichas del atril a posiciones válidas del tablero.
+  * Cada letra se fija en la posición elegida durante la fase de colocación y se retiran si no se determina válida la palabra.
+  * Si una ficha no es contigua al resto de las colocadas y en la misma orientación se devuelve al atril.
+
+* Validación de palabras
+  * Botón de fin de colocación que llama a la función de validación.
+  * Elaboración de lista de palabras formadas para validar.
+  * Validación de palabra no repetida con las del tablero.
+
+* Organización del equipo:
+  * Asignación de tareas y plazos de finalización a cada integrante.
+  * Elaboración de riesgos e historias de usuario futuras.
+  * Buena planificación de las tareas clave a implementar.
+
+3. Conclusiones de la Revisión
+* Los objetivos del sprint eran demasiado ambiciosos y no pudieron completarse a tiempo.
+* Un error en una funcionalidad importante impidió el desarrollo de las demás y con ello el avance de nuestro proyecto.
+* Se desarrollaron los esenciales del juego: las fichas y colocación de palabras.
+* Se quedó pendiente de acabar una función muy grande pero muy importante: la validación de palabra.
+* Estamos desarrollando la parte más importante de la mecánica del Scrabble, necesaria para asentar una base sólida sobre la que continuar en el próximo sprint.
+
+### Retrospectiva del Sprint
+
+1. Qué salió bien
+* Se mantuvo una buena comunicación y colaboración dentro del equipo.
+* Los integrantes estuvieron dispuestos a colaborar con la solución de errores.
+* Se consiguió implementar correctamente la base de la mecánica principal del juego.
+* El trabajo técnico se distribuyó de forma organizada y cada miembro contribuyó activamente.
+
+2. Qué se puede mejorar
+* Los objetivos fueron demasiado ambiciosos para el tiempo disponible.
+* Un error en una tarea crítica bloqueó el progreso general del sprint.
+* Faltó previsión de posibles errores y margen de tiempo para resolverlos sin afectar otras tareas.
+* La interdependencia de tareas impidió el desarrollo de las siguientes cuando una tardaba más de lo esperado en completarse.
+
+3. Acciones para el próximo Sprint
+* Implementar una auto-asignación de tareas, permitiendo que cada miembro elija las que mejor se adapten a sus habilidades y a su horario.
+* Guardar tiempo de margen para imprevistos y resolución de errores.
+* División granular de las tareas para que sean más manejables y se detecten los errores de manera inmediata.
+* Aumentar la independencia de tareas para que se puedan desarrollar simultáneamente y sin que se vean afectadas por errores o retrasos en las anteriores.
+
+4. Conclusiones de la Retrospectiva
+* Es importante ajustar la planificación de los sprints a una carga de trabajo más realista.
+* La previsión de errores y reserva de tiempo para solucionarlos permitirá mantener el ritmo del proyecto.
+* La auto-asignación e independencia de tareas facilitará el progreso de nuestro proyecto en el futuro.
+* La organización y comunicación seguirán siendo puntos clave para el éxito de los próximos sprints.
+* Comenzar por los elementos más primitivos es muy beneficioso a la hora de construir los demás.
