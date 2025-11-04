@@ -84,7 +84,7 @@ Cada turno, un jugador puede:
 
 
 *  Las palabras pueden colocarse horizontal o verticalmente.
-*  El primer jugador debe colocar una palabra horizontal o verticalmente de forma que una de las letras pase por el centro del tablero (casilla estrella ⭐).
+*  El primer jugador debe colocar una palabra horizontal o verticalmente de forma que una de las letras pase por el centro del tablero.
 *  En turnos siguientes, las palabras nuevas deben conectarse con alguna ya existente (como en un crucigrama).
 *  Se pueden formar varias palabras nuevas en un mismo turno, si al colocar una palabra se crean otras cruzadas.
 
@@ -161,7 +161,6 @@ Triple palabra (TP) | Rojo | Triplica el valor total de la palabra
 * Tener un Scrabble temático.
 * Tener jugadores automáticos (con selección de dificultad).
 * Crear una cuenta y poder iniciar sesión automáticamente guardando así mi progreso.
-para guardar mi progreso y evitar introducir mis credenciales cada vez que juego.
 * Completar misiones secundarias pudiendo obtener distintos aspectos visuales como tableros y fichas personalizadas.
 * Poder realizar microtransacciones pudiendo así acelerar el proceso de obtención de aspectos sin necesidad de completar todas las misiones secundarias.
 * Tener un botón de agradecimiento o donación.
