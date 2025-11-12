@@ -199,9 +199,9 @@ A continuación, se detalla la gestión de riesgos del proyecto basada en el mod
 El objetivo es identificar, evaluar y planificar la respuesta ante posibles riesgos técnicos, humanos, organizativos, de herramientas y globales que puedan afectar la calidad, el tiempo o el coste del proyecto.
 
 Cada riesgo se evalúa según su probabilidad de ocurrencia, severidad del impacto y el nivel de riesgo resultante, proponiendo estrategias en tres fases:
-	•	Reducción: acciones preventivas para minimizar la probabilidad o el impacto.
-	•	Supervisión: mecanismos de seguimiento para detectar tempranamente el riesgo.
-	•	Gestión: acciones correctivas en caso de materializarse.
+* Reducción: acciones preventivas para minimizar la probabilidad o el impacto.
+* Supervisión: mecanismos de seguimiento para detectar tempranamente el riesgo.
+* Gestión: acciones correctivas en caso de materializarse.
 
 | Categoría       | Riesgo                                                                                         | Probabilidad | Severidad     | Nivel           | Mitigación                                                                                       |
 |------------------|------------------------------------------------------------------------------------------------|-------------:|--------------:|---------------:|----------------------------------------------------------------------------------------------------|
