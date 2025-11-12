@@ -222,8 +222,35 @@ Cada riesgo se evalúa según su probabilidad de ocurrencia, severidad del impac
 | **Global** | No realizar suficientes pruebas antes de la entrega, resultando en errores graves. | Frecuente | Crítico | Intolerable | Planificar pruebas exhaustivas antes de cada entrega. | Controlar avance del testing en cada sprint. | Retrasar entrega si es necesario para asegurar calidad. |
 
 
+**Planificación temporal de seguimiento**
+
+| **Etapa** | **Actividad** | **Frecuencia** | **Responsable** |
+|------------|----------------|----------------|------------------|
+| Identificación de riesgos | Revisión inicial del documento de riesgos. | Inicio del proyecto | Líder de equipo |
+| Evaluación y actualización | Reevaluar niveles de probabilidad y severidad según los avances. | Cada sprint o iteración | Todo el equipo |
+| Supervisión | Monitorear los indicadores de riesgo y registrar incidencias. | Semanal | Scrum Master o Coordinador |
+| Gestión | Aplicar planes correctivos cuando un riesgo se materializa. | En cuanto se detecte un incidente | Responsable del módulo afectado |
+| Cierre y retrospectiva | Analizar efectividad de las acciones tomadas y actualizar el registro de riesgos. | Final de cada sprint o entrega | Líder de proyecto |
 
 
+**Probabilidad VS Severidad**
+
+| **Probabilidad / Severidad** | **Menor** | **Serio** | **Crítico** |
+|-------------------------------|------------|-------------|--------------|
+| **Remoto** | Bajo | Bajo | Medio |
+| **Ocasional** | Medio | Medio | Alto |
+| **Probable** | Medio | Alto | Intolerable |
+| **Frecuente** | Alto | Alto | Intolerable |
+
+
+**Resumen final**
+La gestión de riesgos del proyecto Scrabble permite anticipar los principales problemas que pueden surgir durante el desarrollo.
+Al introducir las fases de reducción, supervisión y gestión, el equipo puede:
+1. Reducir la probabilidad de errores mediante buenas prácticas preventivas.
+2. Detectar tempranamente los incidentes mediante un seguimiento regular.
+3. Actuar con rapidez y eficacia en caso de que los riesgos se materialicen.
+
+El seguimiento continuo y las reuniones de revisión son esenciales para garantizar que los riesgos estén controlados y el proyecto cumpla los objetivos de calidad, tiempo y funcionalidad.
 
 
 # Estructura 
