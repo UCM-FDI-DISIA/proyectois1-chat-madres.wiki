@@ -203,22 +203,28 @@ Cada riesgo se evalúa según su probabilidad de ocurrencia, severidad del impac
 * Supervisión: mecanismos de seguimiento para detectar tempranamente el riesgo.
 * Gestión: acciones correctivas en caso de materializarse.
 
-| Categoría       | Riesgo                                                                                         | Probabilidad | Severidad     | Nivel           | Mitigación                                                                                       |
-|------------------|------------------------------------------------------------------------------------------------|-------------:|--------------:|---------------:|----------------------------------------------------------------------------------------------------|
-| Técnico          | El sistema no detecta palabras inválidas y permite jugadas incorrectas.                        | Ocasional    | Serio         | Medio          | Revisar cómo se validan las palabras y probar distintos casos.                                     |
-| Técnico          | Error en el cálculo de puntuación total, afectando el resultado final.                         | Ocasional    | Serio         | Medio          | Comprobar los cálculos con ejemplos reales y corregir si hay errores.                              |
-| Técnico          | Fallo al actualizar el tablero en tiempo real, provocando inconsistencias entre jugadores.     | Probable     | Crítico       | Intolerable    | Probar partidas con varios jugadores para asegurar que todos ven lo mismo.                         |
-| Técnico          | Pérdida de progreso al no guardar correctamente el estado de la partida.                       | Ocasional    | Crítico       | Alto           | Asegurarnos de guardar el juego varias veces durante la partida.                                   |
-| Técnico          | Error en la selección de jugadores (por entradas inválidas), impidiendo iniciar la partida.    | Remoto       | Menor         | Tolerable      | Revisar las opciones de entrada antes de empezar el juego.                                         |
-| Técnico          | El sistema no detecta correctamente la condición de fin de partida.                            | Remoto       | Serio         | Bajo           | Revisar bien las reglas de fin de juego y hacer pruebas completas.                                 |
-| Técnico          | Fallos de interfaz: fichas que desaparecen, se superponen o no se pueden arrastrar correctamente. | Frecuente  | Menor         | Medio          | Probar la interfaz varias veces y arreglar los errores que aparezcan.                              |
-| Organizativo     | Descoordinación entre miembros del equipo, provocando integración tardía de funcionalidades.   | Ocasional    | Crítico       | Alto           | Reunirnos regularmente y mantenernos al día con lo que hace cada uno.                              |
-| Organizativo     | Retrasos en desarrollo por mala estimación del esfuerzo.                                       | Probable     | Serio         | Alto           | Planificar mejor y dividir el trabajo en tareas más pequeñas.                                      |
-| Humano           | Dependencia excesiva en un único miembro para tareas críticas.                                 | Probable     | Serio         | Alto           | Compartir conocimientos y que más de una persona conozca cada parte.                               |
-| Humano           | Ausencia de miembros clave en fechas de entrega.                                               | Remoto       | Crítico       | Medio          | Repartir bien el trabajo y tener un plan si alguien no está.                                       |
-| Herramientas     | Fallo o conflicto con librerías externas (React, canvas) afectando la interfaz.                | Ocasional    | Serio         | Medio          | Probar las herramientas con tiempo y tener una alternativa si fallan.                              |
-| Global           | Cambios de requisitos no controlados que alteran la arquitectura.                              | Remoto       | Crítico       | Medio          | Acordar bien lo que se va a hacer antes de cambiar cosas.                                          |
-| Global           | No realizar suficientes pruebas antes de la entrega, resultando en errores graves.             | Frecuente    | Crítico       | Intolerable    | Probar todo bien antes de entregar para evitar fallos grandes.                                     |
+
+| **Categoría** | **Riesgo** | **Probabilidad** | **Severidad** | **Nivel** | **Reducción (Prevención)** | **Supervisión (Seguimiento)** | **Gestión (Respuesta)** |
+|----------------|-------------|------------------|----------------|------------|-----------------------------|-------------------------------|---------------------------|
+| **Técnico** | El sistema no detecta palabras inválidas y permite jugadas incorrectas. | Ocasional | Serio | Medio | Revisar la lógica de validación de palabras y probar distintos casos. | Ejecutar pruebas automáticas de validación tras cada cambio. | Corregir el algoritmo y volver a probar el módulo de validación. |
+| **Técnico** | Error en el cálculo de puntuación total, afectando el resultado final. | Ocasional | Serio | Medio | Comprobar cálculos con ejemplos reales. | Monitorear puntuaciones durante las pruebas. | Revisar el algoritmo de puntuación y revalidar con datos reales. |
+| **Técnico** | Fallo al actualizar el tablero en tiempo real, provocando inconsistencias entre jugadores. | Probable | Crítico | Intolerable | Verificar la sincronización de datos entre clientes y servidor. | Monitorear partidas de prueba con varios usuarios. | Implementar parche urgente en comunicación y sincronización. |
+| **Técnico** | Pérdida de progreso al no guardar correctamente el estado de la partida. | Ocasional | Crítico | Alto | Implementar guardado automático periódico. | Revisar logs de guardado y restauración. | Recuperar partida desde backup y depurar la función de guardado. |
+| **Técnico** | Error en la selección de jugadores (por entradas inválidas), impidiendo iniciar la partida. | Remoto | Menor | Tolerable | Validar entradas antes de iniciar partida. | Ejecutar pruebas de entrada en cada versión. | Corregir el formulario de selección y reiniciar la partida. |
+| **Técnico** | El sistema no detecta correctamente la condición de fin de partida. | Remoto | Serio | Bajo | Revisar reglas de finalización de partida. | Simular escenarios de fin de partida. | Corregir las condiciones y volver a testear. |
+| **Técnico** | Fallos de interfaz: fichas que desaparecen, se superponen o no se pueden arrastrar correctamente. | Frecuente | Menor | Medio | Revisar lógica del arrastre y renderizado. | Ejecutar pruebas manuales de interfaz por sprint. | Corregir errores visuales y validar nuevamente. |
+| **Organizativo** | Descoordinación entre miembros del equipo, provocando integración tardía de funcionalidades. | Ocasional | Crítico | Alto | Establecer reuniones semanales y definir roles claros. | Revisar el avance de tareas en herramientas como GitHub/Trello. | Reasignar tareas y realizar reunión de replanificación. |
+| **Organizativo** | Retrasos en el desarrollo por mala estimación del esfuerzo. | Probable | Serio | Alto | Planificar mejor y dividir tareas grandes en subtareas. | Evaluar avance real en cada iteración. | Ajustar plazos o redistribuir la carga de trabajo. |
+| **Humano** | Dependencia excesiva en un único miembro para tareas críticas. | Probable | Serio | Alto | Fomentar la documentación y compartir conocimientos. | Verificar en reuniones la distribución de tareas. | Redistribuir responsabilidades y realizar sesiones de transferencia. |
+| **Humano** | Ausencia de miembros clave en fechas de entrega. | Remoto | Crítico | Medio | Repartir responsabilidades equitativamente. | Confirmar disponibilidad antes de entregas clave. | Activar plan alternativo o reasignar tareas temporalmente. |
+| **Herramientas** | Fallo o conflicto con librerías externas (React, Canvas) afectando la interfaz. | Ocasional | Serio | Medio | Probar librerías con antelación y versiones estables. | Revisar logs de errores y compatibilidad. | Cambiar de librería o revertir versión problemática. |
+| **Global** | Cambios de requisitos no controlados que alteran la arquitectura. | Remoto | Crítico | Medio | Documentar y aprobar cambios antes de implementarlos. | Revisar solicitudes de cambio en reuniones de control. | Revertir cambios o ajustar arquitectura según impacto. |
+| **Global** | No realizar suficientes pruebas antes de la entrega, resultando en errores graves. | Frecuente | Crítico | Intolerable | Planificar pruebas exhaustivas antes de cada entrega. | Controlar avance del testing en cada sprint. | Retrasar entrega si es necesario para asegurar calidad. |
+
+
+
+
+
 
 # Estructura 
 
