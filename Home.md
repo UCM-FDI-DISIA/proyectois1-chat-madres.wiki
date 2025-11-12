@@ -243,8 +243,7 @@ Cada riesgo se evalúa según su probabilidad de ocurrencia, severidad del impac
 | **Frecuente** | Alto | Alto | Intolerable |
 
 
-**Resumen final**
-La gestión de riesgos del proyecto Scrabble permite anticipar los principales problemas que pueden surgir durante el desarrollo.
+En resumen, la gestión de riesgos del proyecto Scrabble permite anticipar los principales problemas que pueden surgir durante el desarrollo.
 Al introducir las fases de reducción, supervisión y gestión, el equipo puede:
 1. Reducir la probabilidad de errores mediante buenas prácticas preventivas.
 2. Detectar tempranamente los incidentes mediante un seguimiento regular.
