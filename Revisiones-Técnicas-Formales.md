@@ -1,72 +1,99 @@
 Este documento proporciona una revisión técnica de las historias de usuario, riesgos, lecciones aprendidas de revisiones anteriores, conclusiones de las retrospectivas y el plan de acción para el próximo ciclo de desarrollo de los proyectos: Feudalia, Logbait y Venens.
 
-**# 1. Objetivo de la revisión**
-Evaluar la calidad, independencia, claridad y completitud de las Historias de Usuario (HU) del proyecto Logbait, identificando errores formales y proponiendo mejoras según buenas prácticas de ingeniería de requisitos y marco Scrum.
+# Revisión Técnica Formal de Historias de Usuario - Logbait
 
-**# 2. Alcance**
+## 1. Objetivo de la revisión
+Evaluar la calidad, independencia, claridad y completitud de las Historias de Usuario (HU) del proyecto **Logbait**, identificando errores formales y proponiendo mejoras según buenas prácticas de ingeniería de requisitos y marco **Scrum**.
+
+---
+
+## 2. Alcance
 La revisión cubre:
-* Independencia entre HU (criterio INV de INVEST).
-* Claridad y ausencia de ambigüedad.
-* Presencia de condiciones de aceptación.
-* Correcta separación entre tareas técnicas y HU funcionales.
-* Priorización y estimación.
-* Distribución de las HU entre los sprints.
 
-**# 3. Observaciones encontradas**
-**## 3.1 Problemas de independencia entre historias de usuario**
-*** Bloquear usuarios por chat y chat multiusuario**
-No son independientes. La funcionalidad de bloqueo depende de la existencia del chat multiusuario, generando una dependencia circular entre HU.
+- Independencia entre HU (criterio **INV** de **INVEST**).  
+- Claridad y ausencia de ambigüedad.  
+- Presencia de condiciones de aceptación.  
+- Correcta separación entre tareas técnicas y HU funcionales.  
+- Priorización y estimación.  
+- Distribución de las HU entre los sprints.
 
-*** Tener un perfil de usuario / cambiar datos vs menú de inicio de sesión y registro**
-No son HU independientes. Se mezclan flujos iniciales del usuario (registro/login) con la gestión del perfil ya creado. Requieren mayor separación conceptual.
+---
 
-*** Acceder al modo multijugador y HU relacionadas con el propio multijugador**
-No existe independencia: hay HU que solo tienen sentido si otras están implementadas, lo que rompe la separación modular.
+## 3. Observaciones encontradas
 
-*** Final de partida**
-No es independiente, ya que depende completamente del flujo del sistema multijugador, el sistema de puntuación y las reglas de victoria.
+### 3.1 Problemas de independencia entre historias de usuario
 
-*** Mejora de botones**
-No es una Historia de Usuario. Es una tarea técnica o ajuste de interfaz, que no describe funcionalidad esperable por el usuario.
+**Bloquear usuarios por chat y chat multiusuario**  
+No son independientes. La funcionalidad de bloqueo depende del sistema de chat multiusuario, generando dependencia circular entre HU.
 
-**## 3.2 Ambigüedad y falta de condiciones de aceptación**
+**Tener un perfil de usuario / cambiar datos vs menú de inicio de sesión y registro**  
+No son HU independientes. Se mezclan flujos iniciales (registro/login) con la gestión del perfil ya creado. Requieren separación conceptual.
 
-* **“Comenzar la implementación del multijugador”**
-Extremadamente ambigua. No describe qué parte exacta del multijugador se va a construir, qué usuario interactúa y qué resultado observable se espera. Carece completamente de condiciones de aceptación.
+**Acceder al modo multijugador y HU relacionadas**  
+No existe independencia. Varias HU solo tienen sentido si otras están implementadas, rompiendo la modularidad del sistema.
 
-*** Todas las HU del multijugador**
-Tienen descripciones vagas, no describen interacciones del usuario y carecen de criterios de aceptación, lo que imposibilita saber cuándo están “terminadas”.
+**Final de partida**  
+No es independiente, ya que depende del flujo completo del multijugador, la puntuación y las reglas de victoria.
 
-*** Final de partida**
-No especifica qué constituye el final, qué debe mostrarse, ni qué reglas determinan el estado final.
+**Mejora de botones**  
+No constituye una HU funcional. Es una tarea técnica o ajuste de interfaz.
 
-**## 3.3 Falta de atributos esenciales (prioridad, tamaño, valor)**
-* Varias HU no tienen prioridad asignada.
-* Varias HU carecen de estimación (tamaño/story points).
+---
 
-Esto impide organizar correctamente el backlog y prever la carga de trabajo.
+### 3.2 Ambigüedad y falta de condiciones de aceptación
 
-**## 3.4 Errores en la distribución de sprints**
-El sprint 3 está desproporcionadamente largo, acumulando demasiadas HU y rompiendo la capacidad equivalente esperada entre sprints.
-Esto indica una mala planificación, probablemente debido a la falta de estimaciones y dependencias no identificadas.
+**“Comenzar la implementación del multijugador”**  
+Extremadamente ambigua. No define qué parte se va a implementar, qué usuario interviene ni qué resultado observable se espera. No incluye condiciones de aceptación.
 
-**# 4. Impacto de los problemas detectados**
-Los errores encontrados afectan directamente al desarrollo:
-* Dificultad para planificar debido a historias dependientes entre sí.
-* Incremento de deuda técnica por incluir tareas técnicas como HU.
-* Riesgo de retrasos por falta de criterios claros para dar por finalizada una HU.
-* Dependencias ocultas que afectarán el diseño del sistema.
-* Sprints mal dimensionados, lo cual compromete la entrega incremental.
+**Todas las HU del multijugador**  
+Carecen de descripciones concretas, no detallan interacciones del usuario y no poseen criterios de aceptación.
 
-**# 5. Recomendaciones**
-* Redefinir todas las HU ambiguas, particularmente las del multijugador.
-* Separar HU dependientes para garantizar independencia y modularidad.
-* Añadir condiciones de aceptación bajo el formato Given–When–Then.
-* Eliminar o reclasificar tareas técnicas (como “mejora de botones”).
-* Asegurar que cada HU tenga prioridad y tamaño antes de asignarla a un sprint.
-* Reorganizar los sprints según la capacidad real del equipo, equilibrándolos.
-* Documentar explícitamente dependencias entre HU cuando existan.
+**Final de partida**  
+No especifica qué constituye el final, qué debe mostrarse o cómo se determinan las reglas de finalización.
 
-**# 6. Conclusión**
-La revisión muestra una serie de fallos estructurales en la definición y organización de las Historias de Usuario del proyecto Logbait. La mayoría de problemas se deben a ambigüedad, falta de independencia y ausencia de criterios de aceptación.
-Aplicar las recomendaciones anteriores permitirá un backlog más claro, modular y apto para trabajar siguiendo Scrum.
+---
+
+### 3.3 Falta de atributos esenciales (prioridad, tamaño, valor)
+
+- Varias HU no tienen **prioridad** asignada.  
+- Varias HU carecen de **estimación** (story points/tamaño).  
+
+Esto afecta directamente la planificación del backlog y la previsión del esfuerzo requerido.
+
+---
+
+### 3.4 Errores en la distribución de sprints
+
+El **Sprint 3** está desproporcionadamente largo y acumula demasiadas HU, rompiendo la capacidad equivalente esperada entre sprints.  
+Esto indica mala planificación y ausencia de estimaciones consistentes.
+
+---
+
+## 4. Impacto de los problemas detectados
+
+- Dificultad para planificar debido a dependencias no gestionadas.  
+- Incremento de deuda técnica por incluir tareas técnicas como HU.  
+- Riesgo de retrasos derivados de la falta de criterios claros de finalización.  
+- Dependencias ocultas que complican el diseño arquitectónico.  
+- Sprints desequilibrados que comprometen la entrega incremental.
+
+---
+
+## 5. Recomendaciones
+
+- Redefinir todas las HU ambiguas, especialmente las relacionadas con el multijugador.  
+- Separar HU dependientes para garantizar independencia y modularidad.  
+- Añadir condiciones de aceptación siguiendo el formato **Given – When – Then**.  
+- Reclasificar tareas técnicas mal catalogadas como HU.  
+- Asignar prioridad y tamaño a todas las HU antes de incorporarlas a un sprint.  
+- Reorganizar los sprints según la capacidad real del equipo.  
+- Documentar explícitamente dependencias entre HU.
+
+---
+
+## 6. Conclusión
+
+La revisión evidencia fallos estructurales en la definición y organización del backlog del proyecto **Logbait**.  
+Los principales problemas son: falta de independencia, ambigüedad y ausencia de condiciones de aceptación.  
+
+Aplicar las recomendaciones permitirá un backlog más claro, modular y alineado con los principios de Scrum, facilitando un desarrollo más predecible y eficiente.
