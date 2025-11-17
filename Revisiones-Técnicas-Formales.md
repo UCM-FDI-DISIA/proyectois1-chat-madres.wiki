@@ -1,0 +1,1 @@
+Este documento proporciona una revisión técnica de las historias de usuario, riesgos, lecciones aprendidas de revisiones anteriores, conclusiones de las retrospectivas y el plan de acción para el próximo ciclo de desarrollo de los proyectos: Feudalia, Logbait y Venens.
