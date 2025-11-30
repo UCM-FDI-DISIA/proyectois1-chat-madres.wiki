@@ -433,3 +433,82 @@ El progreso de este sprint se gestionará mediante:
 * La auto-asignación e independencia de tareas facilitará el progreso de nuestro proyecto en el futuro.
 * La organización y comunicación seguirán siendo puntos clave para el éxito de los próximos sprints.
 * Comenzar por los elementos más primitivos es muy beneficioso a la hora de construir los demás.
+
+## Sprint – Martes 18/11
+###Revisión del Sprint
+
+1. Objetivos del Sprint
+* Implementar el menú inicial con las distintas opciones del juego.
+* Desarrollar la lógica de selección del número de jugadores.
+* Integrar el sistema multijugador básico: atriles independientes, turnos y rotación entre jugadores.
+* Implementar la colocación de fichas con el teclado.
+* Conectar y finalizar la funcionalidad de validación con la RAE.
+* Añadir el robo aleatorio de fichas desde la bolsa para cada jugador.
+* Implementar un botón de cancelación de colocación de palabra para corregir jugadas antes de validar.
+* Mantener un flujo de desarrollo en paralelo para mejorar la organización y eficiencia del equipo.
+
+2. Logros del Sprint
+* Menú inicial
+  * Creación del menú principal con las opciones básicas del juego (nueva partida, configuración, etc.).
+  * Navegación funcional entre las diferentes pantallas.
+
+* Selección de jugadores
+  * Implementación de la interfaz para escoger el número de jugadores.
+  * Conexión entre la selección y la creación de las estructuras internas de cada jugador.
+
+* Multijugador
+  * Creación de un atril independiente para cada jugador con fichas diferenciadas.
+  * Implementación del sistema de turnos:
+  * Al finalizar un turno, el juego cambia automáticamente al siguiente jugador.
+  * Actualización dinámica del tablero y del atril según quién esté jugando.
+
+* Robo de fichas y gestión de bolsa
+  * Robo aleatorio de fichas para cada jugador según la disponibilidad en la bolsa.
+  * Reposición automática de fichas al finalizar el turno del jugador.
+
+* Colocación de fichas con teclado
+  * Posibilidad de colocar fichas directamente desde el teclado.
+  * Actualización inmediata del tablero en respuesta a la entrada del jugador.
+
+* Validación con la RAE
+  * Integración final con la función/servicio de validación de palabras de la RAE.
+  * Comprobación automática al pulsar el botón de finalizar colocación.
+
+* Botón de cancelación de jugada
+  * Implementación del botón para cancelar la jugada actual.
+  * Las fichas vuelven al atril si el jugador decide modificar la palabra antes de validarla.
+
+* Organización del equipo
+  * Trabajo en paralelo, lo que mejoró la eficiencia y evitó bloqueos.
+  * Mejor distribución del trabajo según habilidades de cada miembro.
+  * Comunicación fluida entre los integrantes durante el desarrollo simultáneo de módulos.
+
+3. Conclusiones de la Revisión
+* Se avanzó notablemente en funcionalidades clave: multijugador, colocación de fichas, validación y menú inicial.
+* Trabajar en paralelo mejoró mucho el rendimiento y la organización del equipo.
+* La integración con la RAE supuso un progreso importante para completar la mecánica principal del juego.
+* El sprint construyó una base sólida para seguir desarrollando características avanzadas del Scrabble.
+
+### Retrospectiva del Sprint
+1. Qué salió bien
+* El trabajo en paralelo redujo tiempos muertos y aceleró el desarrollo.
+* Todos los miembros del equipo pudieron avanzar simultáneamente sin bloquear a los demás.
+* Se consolidó por fin la mecánica multijugador.
+* Buena comunicación y coordinación entre los integrantes.
+
+2. Qué se puede mejorar
+* Surgieron pequeñas incompatibilidades al integrar módulos desarrollados en paralelo.
+* Algunos elementos necesitaban una especificación más detallada antes de implementarse.
+* Faltó tiempo de testing intermedio para evitar correcciones tardías.
+
+3. Acciones para el próximo Sprint
+* Finalizar la implementación del juego de forma online.
+* Reservar tiempo para pruebas de integración antes del cierre de cada módulo.
+* Mejorar la documentación interna para facilitar el trabajo en paralelo.
+* Definir hitos intermedios para verificar compatibilidad entre componentes.
+
+4. Conclusiones de la Retrospectiva
+* Trabajar en paralelo fue un gran acierto y permitió avanzar de manera más eficiente.
+* La integración constante será clave para evitar incompatibilidades futuras.
+* Con el multijugador ya funcional, el proyecto está prácticamente finalizado.
+* Mantener una buena comunicación y una estructura organizada seguirá siendo esencial para el éxito de los próximos sprints.
