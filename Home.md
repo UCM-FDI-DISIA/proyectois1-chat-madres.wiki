@@ -434,6 +434,76 @@ El progreso de este sprint se gestionará mediante:
 * La organización y comunicación seguirán siendo puntos clave para el éxito de los próximos sprints.
 * Comenzar por los elementos más primitivos es muy beneficioso a la hora de construir los demás.
 
+## Sprint - Martes 18/11
+### Revisión del Sprint
+
+1. Objetivos del Sprint
+* Implementar el sistema completo de puntuación del Scrabble.
+* Integrar los multiplicadores de casilla del tablero (Lx2, Lx3, Px2, Px3).
+* Permitir reordenar las fichas del atril manualmente.
+* Implementar el robo aleatorio de fichas desde la bolsa.
+* Finalizar la validación de palabras con la RAE.
+* Implementar la validación completa de palabras colocadas en el tablero.
+* Mostrar mensaje de error si la palabra no es válida o no existe en la RAE.
+
+2. Logros del Sprint
+* Sistema de puntuación
+  * Implementación de la puntuación estándar del Scrabble para cada letra.
+  * Aplicación correcta de los multiplicadores de casilla:
+  * Cálculo final de los puntos de cada jugada tras validar la palabra.
+
+* Reordenar fichas del atril
+  * Función para reordenar libremente las fichas del atril.
+  * Actualización visual inmediata al moverlas.
+
+* Robo aleatorio de fichas
+  * Robo automático y aleatorio desde la bolsa al inicio y al finalizar cada turno.
+  * Control de disponibilidad real en la bolsa antes de asignar nuevas fichas.
+
+* Validación con la RAE
+  * Terminación de la conexión con la herramienta/función de validación de la RAE.
+  * Comprobación automática cuando el jugador finaliza la colocación.
+
+* Validación de palabras
+  * Comprobación de que todas las fichas colocadas forman palabras válidas.
+  * Detección de errores como: palabra inexistente en la RAE, palabras incompletas o no contiguas...
+
+* Mensaje de error claro cuando la palabra no es válida.
+  * Devolución automática de fichas al atril si la validación falla.
+
+* Organización del equipo
+  * Flujo de trabajo más fluido gracias a una mejor distribución de tareas.
+  * Colaboración activa entre integrantes para pulir detalles de la validación y la puntuación.
+
+3. Conclusiones de la Revisión
+* Se ha completado un bloque fundamental del Scrabble: la puntuación y los multiplicadores.
+* La validación con la RAE quedó completamente integrada y funcional.
+* La posibilidad de reordenar las fichas mejora mucho la jugabilidad.
+* El robo aleatorio de fichas garantiza el progreso natural de la partida.
+* El sprint ha reforzado la base mecánica del juego y lo acerca a una versión jugable.
+
+### Retrospectiva del Sprint
+1. Qué salió bien
+* El sistema de puntuación se implementó de forma correcta y sin errores críticos.
+* La conexión con la RAE quedó robusta tras varias pruebas.
+* El equipo logró coordinarse correctamente y cerrar tareas de validación y puntuación.
+* Las nuevas funcionalidades mejoraron la experiencia de juego.
+
+2. Qué se puede mejorar
+* La validación requirió más tiempo del previsto debido a casos especiales.
+* Faltó un pequeño periodo de testing conjunto.
+* Algunas tareas dependían de otras y causaron leves retrasos.
+
+3. Acciones para el próximo Sprint
+* Dedicar tiempo a pruebas conjuntas de la mecánica principal antes de añadir nuevas funciones.
+* Implementar toda la parte de multijugador.
+* Perfeccionar algunos detalles para un uso del juego más cómodo.
+
+4. Conclusiones de la Retrospectiva
+* El sprint ha sido muy productivo y ha reforzado la mecánica principal del juego.
+* La correcta implementación de puntuación, validación y RAE marca un antes y un después en el desarrollo.
+* Mantener una buena organización será clave para los siguientes sprints.
+
 ## Sprint – Martes 28/11
 ### Revisión del Sprint
 
@@ -444,6 +514,8 @@ El progreso de este sprint se gestionará mediante:
 * Implementar la colocación de fichas con el teclado.
 * Implementar un botón de cancelación de colocación de palabra para corregir jugadas antes de validar.
 * Mantener un flujo de desarrollo en paralelo para mejorar la organización y eficiencia del equipo.
+* Implementar la funcionalidad completa de la ficha comodín.
+* Crear los menús de registro, inicio de sesión y gestión de contraseñas.
 
 2. Logros del Sprint
 * Menú inicial
@@ -473,6 +545,17 @@ El progreso de este sprint se gestionará mediante:
   * Mejor distribución del trabajo según habilidades de cada miembro.
   * Comunicación fluida entre los integrantes durante el desarrollo simultáneo de módulos.
 
+* Ficha comodín
+  * Implementación completa de la mecánica del comodín.
+  * Permite asignar manualmente la letra deseada al usarlo en el tablero.
+  * Integración con el sistema de validación y el cómputo de la palabra.
+
+* Menús de usuario
+  * Creación del menú de registro para nuevos jugadores.
+  * Implementación de inicio de sesión funcional.
+  * Gestión básica de contraseñas (introducción, confirmación y validación).
+  * Navegación correcta entre login, registro e inicio de partida.
+
 3. Conclusiones de la Revisión
 * Se avanzó notablemente en funcionalidades clave: multijugador, colocación de fichas, validación y menú inicial.
 * Trabajar en paralelo mejoró mucho el rendimiento y la organización del equipo.
@@ -501,3 +584,4 @@ El progreso de este sprint se gestionará mediante:
 * La integración constante será clave para evitar incompatibilidades futuras.
 * Con el multijugador ya funcional, el proyecto está prácticamente finalizado.
 * Mantener una buena comunicación y una estructura organizada seguirá siendo esencial para el éxito de los próximos sprints.
+
