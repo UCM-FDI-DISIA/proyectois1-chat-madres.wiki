@@ -434,16 +434,14 @@ El progreso de este sprint se gestionará mediante:
 * La organización y comunicación seguirán siendo puntos clave para el éxito de los próximos sprints.
 * Comenzar por los elementos más primitivos es muy beneficioso a la hora de construir los demás.
 
-## Sprint – Martes 18/11
-###Revisión del Sprint
+## Sprint – Martes 28/11
+### Revisión del Sprint
 
 1. Objetivos del Sprint
 * Implementar el menú inicial con las distintas opciones del juego.
 * Desarrollar la lógica de selección del número de jugadores.
 * Integrar el sistema multijugador básico: atriles independientes, turnos y rotación entre jugadores.
 * Implementar la colocación de fichas con el teclado.
-* Conectar y finalizar la funcionalidad de validación con la RAE.
-* Añadir el robo aleatorio de fichas desde la bolsa para cada jugador.
 * Implementar un botón de cancelación de colocación de palabra para corregir jugadas antes de validar.
 * Mantener un flujo de desarrollo en paralelo para mejorar la organización y eficiencia del equipo.
 
@@ -462,17 +460,9 @@ El progreso de este sprint se gestionará mediante:
   * Al finalizar un turno, el juego cambia automáticamente al siguiente jugador.
   * Actualización dinámica del tablero y del atril según quién esté jugando.
 
-* Robo de fichas y gestión de bolsa
-  * Robo aleatorio de fichas para cada jugador según la disponibilidad en la bolsa.
-  * Reposición automática de fichas al finalizar el turno del jugador.
-
 * Colocación de fichas con teclado
   * Posibilidad de colocar fichas directamente desde el teclado.
   * Actualización inmediata del tablero en respuesta a la entrada del jugador.
-
-* Validación con la RAE
-  * Integración final con la función/servicio de validación de palabras de la RAE.
-  * Comprobación automática al pulsar el botón de finalizar colocación.
 
 * Botón de cancelación de jugada
   * Implementación del botón para cancelar la jugada actual.
@@ -486,7 +476,6 @@ El progreso de este sprint se gestionará mediante:
 3. Conclusiones de la Revisión
 * Se avanzó notablemente en funcionalidades clave: multijugador, colocación de fichas, validación y menú inicial.
 * Trabajar en paralelo mejoró mucho el rendimiento y la organización del equipo.
-* La integración con la RAE supuso un progreso importante para completar la mecánica principal del juego.
 * El sprint construyó una base sólida para seguir desarrollando características avanzadas del Scrabble.
 
 ### Retrospectiva del Sprint
