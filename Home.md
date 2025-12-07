@@ -12,6 +12,10 @@ Este proyecto tiene como objetivo programar e implementar una versión digital d
 
 Este proyecto no solo busca recrear una versión funcional del juego, sino también aplicar buenas prácticas de programación y colaboración en equipo.
 
+En este proyecto utilizamos el motor Godot con un código escrito en GDScript.
+Este proyecto fue creado como parte de una práctica educativa de Ingeniería de Software I mediante Github Classroom.
+
+
 # Como jugar a nuestro Scrabble (reglas)
 
 
