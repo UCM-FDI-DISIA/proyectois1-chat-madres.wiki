@@ -256,17 +256,25 @@ El seguimiento continuo y las reuniones de revisión son esenciales para garanti
 
 El repositorio de Scrabble está organizado para facilitar el desarrollo colaborativo, la documentación clara y el seguimiento ágil del progreso del proyecto. A continuación, se detallan los principales componentes que lo conforman:
 
-* README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
+* Carpeta principal scrabble-definitivo: recoge la implementación digital del juego del Scrabble y el código fuente necesario para crear y gestionar partidas de Scrabble digitalizado; incluyendo lógica del juego, interfaz…
 
-* Wiki: espacio dedicado a la documentación funcional y técnica del proyecto. Contiene los objetivos, la descripción del sistema, las historias de usuario, la gestión de riesgos, la arquitectura prevista y las guías de instalación y contribución. Se actualiza conforme avanza el desarrollo.
+* Archivo README.md: archivo principal del repositorio que ofrece una visión general del proyecto. Incluye información básica sobre el objetivo del juego, el estado actual del desarrollo, enlaces a la wiki y a las herramientas de seguimiento, así como indicaciones iniciales para contribuir o ejecutar el proyecto.
+
+* Archivo CONTROLES.MD: archivo que proporciona una guía clara sobre los controles necesarios para jugar al Scrabble implemetado en el repositorio. Además, incluye posibles errores y que hacer ante estos.
+
+* Wiki: espacio dedicado a la documentación funcional y técnica del proyecto. Contiene los objetivos, la descripción del sistema, las historias de usuario, la gestión de riesgos, la arquitectura prevista, los sprints y las guías de instalación y contribución. Se actualiza conforme avanza el desarrollo.
+
+* Issues: sección que contiene todas las tareas pero sin organizar.
 
 * Project Backlog: repositorio de todas las funcionalidades planificadas, mejoras y requisitos pendientes de implementar. 
 
-* Sprint Backlog: conjunto de tareas seleccionadas del Project Backlog para desarrollarse durante un sprint determinado. Permite al equipo centrarse en objetivos concretos y medibles a corto plazo, facilitando la planificación y el seguimiento del progreso.
+* Project Board: tablero visual que refleja el estado actualizado de las tareas del proyecto.  Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo. El tablero se organiza en diferentes columnas, cada una representando la fase en la que se encuentra cada tarea dentro del proceso de trabajo del equipo: 
 
-* Issues: sección utilizada para registrar incidencias, nuevas funcionalidades o mejoras propuestas.
-
-* Project Board: tablero visual que refleja el estado actual de las tareas (To Do, In Progress, Done). Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo.
+- Pendientes: Tareas que aún no han sido realizadas ni planificadas para los próximos sprints.
+- Sprint actual: Tareas seleccionadas y planificadas para que se realicen durante el sprint en curso.
+- In progress: Tareas en las que el equipo está trabajando activamente en este momento.
+- Review: Tareas que requieren ser revisadas o que han presentado algún error durante su desarrollo.
+- Done: Tareas que ya han sido revisadas y finalizadas correctamente.
 
 
 # Sprint
