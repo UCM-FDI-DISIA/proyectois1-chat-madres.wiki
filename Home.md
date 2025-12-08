@@ -310,11 +310,13 @@ Antonio Gao
 * **Scrum Master:** 
 Sara Alonso Bartolomé
 * **Equipo de desarrollo:** 
+Sara Alonso Bartolomé,
+Daniel Doménech Herranz,
 Rocío Larrea Briceño,
+Antonio Gao,
 Silvia García Torres,
-Sara Marín Ochoa,
-Daniel Doménech Herranz y
-Ana Marcos Hernández
+Ana Marcos Hernández y
+Sara Marín Ochoa
 
 > Estos roles se documentarán a medida que avance el trabajo colaborativo.
 
