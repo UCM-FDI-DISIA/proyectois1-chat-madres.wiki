@@ -599,3 +599,82 @@ El progreso de este sprint se gestionará mediante:
 * Con el multijugador ya funcional, el proyecto está prácticamente finalizado.
 * Mantener una buena comunicación y una estructura organizada seguirá siendo esencial para el éxito de los próximos sprints.
 
+## Sprint – Martes 9/12
+### Revisión del Sprint
+
+1. Objetivos del Sprint
+* Revisar y estabilizar todas las funcionalidades implementadas en sprints anteriores.
+* Finalizar tareas que habían quedado a medias para obtener una versión totalmente ejecutable del juego.
+* Mejorar el apartado visual y la experiencia de usuario.
+* Implementar funcionalidades opcionales que aporten valor añadido al proyecto.
+* Preparar el proyecto final para su entrega y presentación.
+
+2. Logros del Sprint
+* Revisión y corrección general
+* Revisión completa del funcionamiento del juego para asegurar su estabilidad.
+* Corrección de errores detectados en turnos, validaciones y flujo de partida.
+* Finalización de tareas pendientes de sprints anteriores.
+
+* Mejoras visuales y de experiencia de usuario
+* Implementación de un logo propio del juego.
+* Incorporación de imágenes de fondo para mejorar la ambientación visual.
+* Creación de distintos modos de juego temáticos (Navidad, Ciencia, Naturaleza).
+* Mejora general de la estética del juego para una presentación más cuidada.
+
+* Nuevas funcionalidades opcionales
+* Implementación de un sistema de validación temática.
+* Antes de validar una palabra, el resto de jugadores puede decidir si la palabra encaja con la temática seleccionada.
+* La palabra solo se acepta si el grupo la considera válida dentro del contexto del modo de juego.
+
+* Pantalla de carga
+* Creación de una pantalla de carga con barra de progreso y porcentaje mientras se inicializa la partida.
+
+* Pantalla de fin de juego
+* Implementación de una pantalla final que muestra el ganador de la partida y el resultado final.
+
+* Mejoras en la jugabilidad
+* Implementación del botón de finalizar partida en cualquier momento.
+* Posibilidad de finalizar el turno sin necesidad obligatoria de colocar o intercambiar fichas.
+* Ajustes en el flujo de turnos para hacerlo más flexible e intuitivo.
+
+* Sistema de progresión
+* Implementación de un sistema de experiencia.
+* Obtención de experiencia al ganar partidas.
+* Sistema de misiones para conseguir experiencia adicional.
+
+* Creación de una tienda
+* Posibilidad de desbloquear elementos con la experiencia obtenida.
+* Implementación inicial centrada en la compra de música de fondo.
+
+* Audio
+* Incorporación de música de fondo para mejorar la inmersión durante la partida.
+
+3. Conclusiones de la Revisión
+* El sprint permitió cerrar el proyecto con una versión completamente funcional y ejecutable.
+* Se mejoró notablemente la experiencia de usuario tanto a nivel visual como jugable.
+* Las funcionalidades opcionales añadieron personalidad y diferenciación al juego.
+* El proyecto quedó listo para su presentación final, mostrando un alto nivel de completitud y cuidado en los detalles.
+
+### Retrospectiva del Sprint
+
+1. Qué salió bien
+* Se logró integrar y estabilizar todas las funcionalidades desarrolladas a lo largo del proyecto.
+* El equipo consiguió transformar el juego en un producto completo y pulido.
+* Las mejoras visuales y opcionales aportaron un valor añadido notable al resultado final.
+* Buena coordinación del equipo para cerrar tareas pendientes y realizar ajustes finales.
+
+2. Qué se puede mejorar
+* Algunas mejoras visuales y opcionales podrían haberse planteado antes para distribuir mejor el trabajo.
+* El volumen de tareas finales fue elevado al concentrarse muchas mejoras en el último sprint.
+* Habría sido útil disponer de más tiempo para pruebas finales con todos los modos de juego.
+
+3. Acciones para el próximo Sprint
+* Priorizar la estabilidad y corrección de errores frente a la incorporación de nuevas funcionalidades.
+* Finalizar completamente todas las tareas pendientes antes de añadir mejoras opcionales.
+* Centrar el trabajo en la experiencia de usuario y en la presentación final del proyecto.
+
+4. Conclusiones de la Retrospectiva
+* Este sprint sirvió para consolidar todo el trabajo realizado durante el cuatrimestre.
+* El equipo fue capaz de entregar un proyecto completo, funcional y con un alto nivel de detalle.
+* La experiencia adquirida a lo largo de los sprints permitió trabajar de forma eficiente en la fase final.
+* El resultado final refleja una evolución clara tanto en el uso de Scrum como en la productividad y organización del equipo.
