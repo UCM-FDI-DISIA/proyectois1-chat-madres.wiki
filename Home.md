@@ -611,43 +611,43 @@ El progreso de este sprint se gestionará mediante:
 
 2. Logros del Sprint
 * Revisión y corrección general
-* Revisión completa del funcionamiento del juego para asegurar su estabilidad.
-* Corrección de errores detectados en turnos, validaciones y flujo de partida.
-* Finalización de tareas pendientes de sprints anteriores.
+  * Revisión completa del funcionamiento del juego para asegurar su estabilidad.
+  * Corrección de errores detectados en turnos, validaciones y flujo de partida.
+  * Finalización de tareas pendientes de sprints anteriores.
 
 * Mejoras visuales y de experiencia de usuario
-* Implementación de un logo propio del juego.
-* Incorporación de imágenes de fondo para mejorar la ambientación visual.
-* Creación de distintos modos de juego temáticos (Navidad, Ciencia, Naturaleza).
-* Mejora general de la estética del juego para una presentación más cuidada.
+  * Implementación de un logo propio del juego.
+  * Incorporación de imágenes de fondo para mejorar la ambientación visual.
+  * Creación de distintos modos de juego temáticos (Navidad, Ciencia, Naturaleza).
+  * Mejora general de la estética del juego para una presentación más cuidada.
 
 * Nuevas funcionalidades opcionales
-* Implementación de un sistema de validación temática.
-* Antes de validar una palabra, el resto de jugadores puede decidir si la palabra encaja con la temática seleccionada.
-* La palabra solo se acepta si el grupo la considera válida dentro del contexto del modo de juego.
+  * Implementación de un sistema de validación temática.
+  * Antes de validar una palabra, el resto de jugadores puede decidir si la palabra encaja con la temática seleccionada.
+  * La palabra solo se acepta si el grupo la considera válida dentro del contexto del modo de juego.
 
 * Pantalla de carga
-* Creación de una pantalla de carga con barra de progreso y porcentaje mientras se inicializa la partida.
+  * Creación de una pantalla de carga con barra de progreso y porcentaje mientras se inicializa la partida.
 
 * Pantalla de fin de juego
-* Implementación de una pantalla final que muestra el ganador de la partida y el resultado final.
+  * Implementación de una pantalla final que muestra el ganador de la partida y el resultado final.
 
 * Mejoras en la jugabilidad
-* Implementación del botón de finalizar partida en cualquier momento.
-* Posibilidad de finalizar el turno sin necesidad obligatoria de colocar o intercambiar fichas.
-* Ajustes en el flujo de turnos para hacerlo más flexible e intuitivo.
+  * Implementación del botón de finalizar partida en cualquier momento.
+  * Posibilidad de finalizar el turno sin necesidad obligatoria de colocar o intercambiar fichas.
+  * Ajustes en el flujo de turnos para hacerlo más flexible e intuitivo.
 
 * Sistema de progresión
-* Implementación de un sistema de experiencia.
-* Obtención de experiencia al ganar partidas.
-* Sistema de misiones para conseguir experiencia adicional.
+  * Implementación de un sistema de experiencia.
+  * Obtención de experiencia al ganar partidas.
+  * Sistema de misiones para conseguir experiencia adicional.
 
 * Creación de una tienda
-* Posibilidad de desbloquear elementos con la experiencia obtenida.
-* Implementación inicial centrada en la compra de música de fondo.
+  * Posibilidad de desbloquear elementos con la experiencia obtenida.
+  * Implementación inicial centrada en la compra de música de fondo.
 
 * Audio
-* Incorporación de música de fondo para mejorar la inmersión durante la partida.
+  * Incorporación de música de fondo para mejorar la inmersión durante la partida.
 
 3. Conclusiones de la Revisión
 * El sprint permitió cerrar el proyecto con una versión completamente funcional y ejecutable.
