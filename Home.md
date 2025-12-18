@@ -340,7 +340,7 @@ El progreso de este sprint se gestionará mediante:
 * Crear los primeros elementos visuales (tablero y menú de ayuda).
 * Pensar en posibles riesgos y en historias de usuario opcionales.
 
-2.Planificación del Sprint
+2. Planificación del Sprint
 * Revisión y corrección de historias de usuario iniciales.
 * Definición de las reglas básicas del Scrabble a implementar.
 * Creación de una estructura inicial del proyecto.
