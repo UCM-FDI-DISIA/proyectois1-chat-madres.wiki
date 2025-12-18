@@ -340,7 +340,21 @@ El progreso de este sprint se gestionará mediante:
 * Crear los primeros elementos visuales (tablero y menú de ayuda).
 * Pensar en posibles riesgos y en historias de usuario opcionales.
 
-2. Logros del Sprint
+2.Planificación del Sprint
+* Revisión y corrección de historias de usuario iniciales.
+* Definición de las reglas básicas del Scrabble a implementar.
+* Creación de una estructura inicial del proyecto.
+* Diseño visual preliminar del tablero.
+* Creación de un menú de ayuda básico.
+* Organización del equipo y asignación inicial de roles.
+* Configuración del repositorio de GitHub, Issues y Project Backlog.
+
+3. Criterios de finalización
+* Tablero visible en pantalla.
+* Menú de ayuda funcional.
+* Repositorio organizado y flujo de trabajo establecido.
+
+4. Logros del Sprint
 
 * Tablero visual:
   * Se diseñó y mostró la cuadrícula principal del juego.
@@ -354,7 +368,7 @@ El progreso de este sprint se gestionará mediante:
   * Se anotaron riesgos y posibles historias de usuario futuras.
   * Se dejó claro qué hacer en las próximas etapas.
 
-3. Conclusiones de la Revisión
+5. Conclusiones de la Revisión
 * El tablero ya es visible, aunque aún no funcional.
 * Se cumplieron las tareas planeadas para este sprint inicial.
 * La estructura general del proyecto está encaminada para empezar con la lógica principal del juego en el siguiente sprint.
@@ -390,7 +404,21 @@ El progreso de este sprint se gestionará mediante:
 * Desarrollar la colocación de palabras en el tablero.
 * Implementar la validación de palabras, de modo que si son válidas se fijen en el tablero, y si no, se devuelvan las fichas al atril.
 
-2. Logros del Sprint
+2. Planificación del Sprint
+* Implementación del sistema de fichas y bolsa.
+* Reparto aleatorio de fichas a los jugadores.
+* Desarrollo de la colocación de fichas en el tablero.
+* Control de posiciones válidas y contigüidad.
+* Inicio de la validación de palabras colocadas.
+* Devolución de fichas al atril en caso de jugada inválida.
+* Reorganización de tareas en GitHub mediante Issues.
+
+3. Criterios de finalización
+* Fichas visibles y funcionales.
+* Colocación correcta de palabras en el tablero.
+* Validaciones básicas de colocación implementadas.
+
+4. Logros del Sprint
 * Fichas
   * Creación de las fichas y de la bolsa que las gestiona.
   * Asignación aleatoria en función de la cantidad de cada letra disponible en la bolsa.
@@ -414,7 +442,7 @@ El progreso de este sprint se gestionará mediante:
   * Elaboración de riesgos e historias de usuario futuras.
   * Buena planificación de las tareas clave a implementar.
 
-3. Conclusiones de la Revisión
+5. Conclusiones de la Revisión
 * Los objetivos del sprint eran demasiado ambiciosos y no pudieron completarse a tiempo.
 * Un error en una funcionalidad importante impidió el desarrollo de las demás y con ello el avance de nuestro proyecto.
 * Se desarrollaron los esenciales del juego: las fichas y colocación de palabras.
@@ -460,7 +488,21 @@ El progreso de este sprint se gestionará mediante:
 * Implementar la validación completa de palabras colocadas en el tablero.
 * Mostrar mensaje de error si la palabra no es válida o no existe en la RAE.
 
-2. Logros del Sprint
+2. Planificación del Sprint
+* Implementación del sistema de puntuación por letra.
+* Integración de multiplicadores de casilla (Lx2, Lx3, Px2, Px3).
+* Finalización de la validación completa de palabras.
+* Integración de la validación con la RAE.
+* Implementación del robo automático de fichas desde la bolsa.
+* Mejora de la gestión del atril (reordenación de fichas).
+* Manejo de errores y mensajes informativos al jugador.
+
+3. Criterios de finalización
+* Cálculo correcto de puntuación por jugada.
+* Validación completa de todas las palabras colocadas.
+* Flujo de turno estable sin errores críticos.
+
+4. Logros del Sprint
 * Sistema de puntuación
   * Implementación de la puntuación estándar del Scrabble para cada letra.
   * Aplicación correcta de los multiplicadores de casilla:
@@ -489,7 +531,7 @@ El progreso de este sprint se gestionará mediante:
   * Flujo de trabajo más fluido gracias a una mejor distribución de tareas.
   * Colaboración activa entre integrantes para pulir detalles de la validación y la puntuación.
 
-3. Conclusiones de la Revisión
+5. Conclusiones de la Revisión
 * Se ha completado un bloque fundamental del Scrabble: la puntuación y los multiplicadores.
 * La validación con la RAE quedó completamente integrada y funcional.
 * La posibilidad de reordenar las fichas mejora mucho la jugabilidad.
@@ -531,7 +573,23 @@ El progreso de este sprint se gestionará mediante:
 * Implementar la funcionalidad completa de la ficha comodín.
 * Crear los menús de registro, inicio de sesión y gestión de contraseñas.
 
-2. Logros del Sprint
+2. Planificación del Sprint
+* Creación del menú inicial del juego.
+* Implementación de la selección del número de jugadores.
+* Desarrollo del sistema multijugador con turnos.
+* Atriles independientes por jugador.
+* Implementación de colocación de fichas mediante teclado.
+* Botón de cancelación de jugada antes de validación.
+* Implementación de la ficha comodín.
+* Desarrollo de menús de registro e inicio de sesión.
+* Trabajo en paralelo para reducir dependencias.
+
+3. Criterios de finalización
+* Multijugador funcional con rotación de turnos.
+* Menús de navegación operativos.
+* Comodín integrado correctamente.
+
+4. Logros del Sprint
 * Menú inicial
   * Creación del menú principal con las opciones básicas del juego (nueva partida, configuración, etc.).
   * Navegación funcional entre las diferentes pantallas.
@@ -570,7 +628,7 @@ El progreso de este sprint se gestionará mediante:
   * Gestión básica de contraseñas (introducción, confirmación y validación).
   * Navegación correcta entre login, registro e inicio de partida.
 
-3. Conclusiones de la Revisión
+5. Conclusiones de la Revisión
 * Se avanzó notablemente en funcionalidades clave: multijugador, colocación de fichas, validación y menú inicial.
 * Trabajar en paralelo mejoró mucho el rendimiento y la organización del equipo.
 * El sprint construyó una base sólida para seguir desarrollando características avanzadas del Scrabble.
@@ -609,7 +667,21 @@ El progreso de este sprint se gestionará mediante:
 * Implementar funcionalidades opcionales que aporten valor añadido al proyecto.
 * Preparar el proyecto final para su entrega y presentación.
 
-2. Logros del Sprint
+2. Planificación del Sprint
+* Revisión y corrección global de errores.
+* Integración final de todas las funcionalidades.
+* Mejora del apartado visual del juego.
+* Implementación de funcionalidades opcionales.
+* Creación de pantallas de carga y fin de partida.
+* Mejora de la experiencia de usuario.
+* Preparación del proyecto para su entrega final.
+
+3. Criterios de finalización
+* Juego completamente funcional y estable.
+* Experiencia de usuario cuidada.
+* Proyecto listo para presentación.
+
+4. Logros del Sprint
 * Revisión y corrección general
   * Revisión completa del funcionamiento del juego para asegurar su estabilidad.
   * Corrección de errores detectados en turnos, validaciones y flujo de partida.
@@ -649,7 +721,7 @@ El progreso de este sprint se gestionará mediante:
 * Audio
   * Incorporación de música de fondo para mejorar la inmersión durante la partida.
 
-3. Conclusiones de la Revisión
+5. Conclusiones de la Revisión
 * El sprint permitió cerrar el proyecto con una versión completamente funcional y ejecutable.
 * Se mejoró notablemente la experiencia de usuario tanto a nivel visual como jugable.
 * Las funcionalidades opcionales añadieron personalidad y diferenciación al juego.
