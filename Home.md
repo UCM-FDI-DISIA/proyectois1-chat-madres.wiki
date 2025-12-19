@@ -560,7 +560,7 @@ El progreso de este sprint se gestionará mediante:
 * La correcta implementación de puntuación, validación y RAE marca un antes y un después en el desarrollo.
 * Mantener una buena organización será clave para los siguientes sprints.
 
-## Sprint – Martes 28/11
+## Sprint – Viernes 28/11
 ### Revisión del Sprint
 
 1. Objetivos del Sprint
