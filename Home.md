@@ -274,11 +274,11 @@ El repositorio de Scrabble está organizado para facilitar el desarrollo colabor
 
 * Project Board: tablero visual que refleja el estado actualizado de las tareas del proyecto.  Permite gestionar el flujo de trabajo de forma ágil y mantener una visión clara del progreso del equipo. El tablero se organiza en diferentes columnas, cada una representando la fase en la que se encuentra cada tarea dentro del proceso de trabajo del equipo: 
 
--Pendientes: Tareas que aún no han sido realizadas ni planificadas para los próximos sprints.
--Sprint actual: Tareas seleccionadas y planificadas para que se realicen durante el sprint en curso.
--In progress: Tareas en las que el equipo está trabajando activamente en este momento.
--Review: Tareas que requieren ser revisadas o que han presentado algún error durante su desarrollo.
--Done: Tareas que ya han sido revisadas y finalizadas correctamente.
+1. Pendientes: Tareas que aún no han sido realizadas ni planificadas para los próximos sprints.
+2. Sprint actual: Tareas seleccionadas y planificadas para que se realicen durante el sprint en curso.
+3. In progress: Tareas en las que el equipo está trabajando activamente en este momento.
+4. Review: Tareas que requieren ser revisadas o que han presentado algún error durante su desarrollo.
+5. Done: Tareas que ya han sido revisadas y finalizadas correctamente.
 
 
 # Sprint
